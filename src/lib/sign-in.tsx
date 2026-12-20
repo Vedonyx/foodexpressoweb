@@ -13,7 +13,7 @@ export function SignIn({ role, error }: {role:'customer'|'admin';error:string}) 
     e.preventDefault();setWorking(true);setMessage('');
     try{
       if(register){
-        const {data,error}=await supabase.auth.signUp({email:email.trim(),password,options:{data:{name:name.trim()}}});
+        const {data,error}=await supabase.auth.signUp({email:email.trim(),password,options:{data:{name:name.trim()},emailRedirectTo:window.location.origin}});
         if(error) throw error;
         if(!data.session) setMessage('Check your email to confirm your account, then sign in.');
       }else{
