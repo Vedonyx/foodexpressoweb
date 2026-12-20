@@ -1,0 +1,100 @@
+{
+  "retrievedAt": "2026-11-28",
+  "usage": "Food imagery for an interactive brand prototype. Proposed product naming, portioning and pricing are demo concepts. Marketplace image presence does not independently verify current portions or whether a photo was originally camera-shot.",
+  "assets": [
+    {
+      "file": "thali.jpg",
+      "dish": "Veg Thali",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/f8cdc178-adb8-4091-ba8b-73b430a12879_d5873696-8a08-48d1-b6a1-9631132fe635.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/25/f8cdc178-adb8-4091-ba8b-73b430a12879_d5873696-8a08-48d1-b6a1-9631132fe635.png",
+      "byteLength": 142679
+    },
+    {
+      "file": "paneer.jpg",
+      "dish": "Kadhai Paneer",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/bc71fcfe-7aff-4c92-a1da-3caa43deb7e9_34f1f021-1f01-4471-bad8-25e33afcf978.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/23/bc71fcfe-7aff-4c92-a1da-3caa43deb7e9_34f1f021-1f01-4471-bad8-25e33afcf978.png",
+      "byteLength": 140430
+    },
+    {
+      "file": "rajma.jpg",
+      "dish": "Rajma Rice",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/b44cf1b6-775a-4892-943d-491cabf96f2c_25e9b886-cbd2-4748-bb29-a1a3f5626733.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/25/b44cf1b6-775a-4892-943d-491cabf96f2c_25e9b886-cbd2-4748-bb29-a1a3f5626733.png",
+      "byteLength": 161868
+    },
+    {
+      "file": "chicken.jpg",
+      "dish": "Chicken Curry",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/c3c943b8-27f1-4ba8-8ce5-61eddab79ad8_4a0b50c9-b509-497d-9397-d74164391a28.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/23/c3c943b8-27f1-4ba8-8ce5-61eddab79ad8_4a0b50c9-b509-497d-9397-d74164391a28.png",
+      "byteLength": 144460
+    },
+    {
+      "file": "chole.jpg",
+      "dish": "Chole Rice",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/7ac4bd57-57bc-455b-b4f2-f74078ae7c7f_f6cc87d1-afd5-4ba8-8284-8570f73e536f.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/25/7ac4bd57-57bc-455b-b4f2-f74078ae7c7f_f6cc87d1-afd5-4ba8-8284-8570f73e536f.png",
+      "byteLength": 180685
+    },
+    {
+      "file": "dal.jpg",
+      "dish": "Dal Makhani",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/33ad7cb0-7ee1-48b6-a4b4-d8c90817d292_e369f884-ea74-4536-a02a-a74dba2afee8.jpg",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/22/33ad7cb0-7ee1-48b6-a4b4-d8c90817d292_e369f884-ea74-4536-a02a-a74dba2afee8.jpg",
+      "byteLength": 185271
+    },
+    {
+      "file": "noodles.jpg",
+      "dish": "Veg Noodles",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/413a40e8-da55-4e23-a19c-fe2399428f3b_0a8d6f4c-53df-4fad-b6e6-b58aeb1819e0.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/23/413a40e8-da55-4e23-a19c-fe2399428f3b_0a8d6f4c-53df-4fad-b6e6-b58aeb1819e0.png",
+      "byteLength": 135222
+    },
+    {
+      "file": "special-thali.jpg",
+      "dish": "Special Veg Thali",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/9a855c01-af10-45f3-94b7-a4bbe354597c_425e53d1-d4af-4025-84eb-478a6dc7ad4a.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/25/9a855c01-af10-45f3-94b7-a4bbe354597c_425e53d1-d4af-4025-84eb-478a6dc7ad4a.png",
+      "byteLength": 134887
+    },
+    {
+      "file": "deluxe-thali.jpg",
+      "dish": "Deluxe Thali",
+      "sourceKind": "Food Expresso marketplace menu image",
+      "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094",
+      "originalImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/ca2f3e56-632e-4914-b545-de5e6cf48181_340bbd16-b1c1-4f65-b858-8a1bac3ea1bc.png",
+      "downloadedImageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_jpg,q_85,w_1000/FOOD_CATALOG/IMAGES/CMS/2026/6/25/ca2f3e56-632e-4914-b545-de5e6cf48181_340bbd16-b1c1-4f65-b858-8a1bac3ea1bc.png",
+      "byteLength": 151143
+    },
+    {
+      "file": "dessert.jpg",
+      "dish": "Gulab Jamun",
+      "sourceKind": "Illustrative stock photo; not Food Expresso's actual meal",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gulab-jamun-wallpaper-1.jpg",
+      "license": "CC BY-SA 4.0",
+      "downloadedImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gulab-jamun-wallpaper-1.jpg",
+      "byteLength": 113579,
+      "author": "Sapra5379",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "None; original image copied unchanged"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Image sources for the Food Expresso prototype
+
+Food Expresso catalogue images:
+thali.jpg, paneer.jpg, rajma.jpg, chicken.jpg, chole.jpg, dal.jpg,
+noodles.jpg, special-thali.jpg, deluxe-thali.jpg
+Source: https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094
+Used as references for this brand prototype. Original marketplace assets are
+listed individually in SOURCES.json. Their presence in the marketplace does not
+independently verify current serving sizes or camera-shot photo authenticity.
+
+Illustrative dessert image (not a Food Expresso product photograph):
+dessert.jpg — Gulab-jamun-wallpaper-1.jpg by Sapra5379
+Source: https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes: none; copied unchanged.
+
+logo-concept-reference.png is the AI-generated Food Expresso concept board from
+this conversation, provided for design reference, not as production logo artwork.

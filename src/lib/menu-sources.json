@@ -1,0 +1,452 @@
+[
+  {
+    "id": "veg-thali",
+    "name": "Veg Thali",
+    "category": "Veg Thali",
+    "price": 264,
+    "veg": true,
+    "description": "Dal fry, mixed vegetables, bread and rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/f8cdc178-adb8-4091-ba8b-73b430a12879_d5873696-8a08-48d1-b6a1-9631132fe635.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "special-veg-thali",
+    "name": "Special Veg Thali",
+    "category": "Veg Thali",
+    "price": 335,
+    "veg": true,
+    "description": "Dal makhani, mixed vegetables, bread and raita.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/9a855c01-af10-45f3-94b7-a4bbe354597c_425e53d1-d4af-4025-84eb-478a6dc7ad4a.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "deluxe-thali",
+    "name": "Deluxe Thali",
+    "category": "Veg Thali",
+    "price": 359,
+    "veg": true,
+    "description": "Dal makhani, paneer, vegetables, bread and sides.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/ca2f3e56-632e-4914-b545-de5e6cf48181_340bbd16-b1c1-4f65-b858-8a1bac3ea1bc.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "amritsari-thali",
+    "name": "Amritsari Thali",
+    "category": "Veg Thali",
+    "price": 288,
+    "veg": true,
+    "description": "Kulcha, chole, paneer, rice and sides.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/8b5c5889-5d06-4898-b395-71f73d01879e_b6bc6dae-36a1-415a-920a-0b549518eb85.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "shahi-paneer-thali",
+    "name": "Shahi Paneer Thali",
+    "category": "Veg Thali",
+    "price": 335,
+    "veg": true,
+    "description": "Shahi paneer, dal makhani, bread, rice and raita.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/7884d89d-fcba-468c-9fdc-85d19930e910_fc13e3ae-b60c-4583-9cac-db928fba4847.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "butter-chicken-thali",
+    "name": "Butter Chicken Thali",
+    "category": "Non Veg Thali",
+    "price": 384,
+    "veg": false,
+    "description": "Butter chicken, dal, bread, rice and sides.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/d273e7b5-c280-4533-a6f5-7055abe894b0_98948a3e-e309-4226-bbfb-e15e508c32bc.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "egg-curry-thali",
+    "name": "Egg Curry Thali",
+    "category": "Non Veg Thali",
+    "price": 276,
+    "veg": false,
+    "description": "Egg curry, dal, bread, rice and sides.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/3decfe1a-e56d-4c02-9c09-433f57fb9eb7_f90d0fc8-4be3-499b-9c9f-06c2ec712aae.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-curry-thali",
+    "name": "Chicken Curry Thali",
+    "category": "Non Veg Thali",
+    "price": 372,
+    "veg": false,
+    "description": "Chicken curry, dal, bread and sides.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/e883fef1-2eab-4bae-9dd1-1012e6673926_a817f5fe-d536-4945-9b66-f299be0142c2.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "kadhai-paneer",
+    "name": "Kadhai Paneer",
+    "category": "Veg Main Course",
+    "price": 249,
+    "veg": true,
+    "description": "Paneer with capsicum and onions.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/bc71fcfe-7aff-4c92-a1da-3caa43deb7e9_34f1f021-1f01-4471-bad8-25e33afcf978.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "paneer-lababdar",
+    "name": "Paneer Lababdar",
+    "category": "Veg Main Course",
+    "price": 249,
+    "veg": true,
+    "description": "Paneer in creamy tomato gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/e546ccf6-7203-4d23-b494-f1c9f95349d4_adac130b-68a2-4f03-90a9-853a71a7b6e6.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer",
+    "category": "Veg Main Course",
+    "price": 299,
+    "veg": true,
+    "description": "Paneer in spinach gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/91934330-1e11-4f10-a8c4-3a8d89ad29b1_9b39caa6-6529-404b-a940-6309c7a121a5.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "shahi-paneer",
+    "name": "Shahi Paneer",
+    "category": "Veg Main Course",
+    "price": 249,
+    "veg": true,
+    "description": "Paneer in cashew-cream gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/da6d1e6d-a835-48bf-ab38-61b38c920d35_260e2689-43c9-4370-a9f3-122a5cfd35c7.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "dal-makhani",
+    "name": "Dal Makhani",
+    "category": "Veg Main Course",
+    "price": 199,
+    "veg": true,
+    "description": "Black lentils with butter and cream.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/33ad7cb0-7ee1-48b6-a4b4-d8c90817d292_e369f884-ea74-4536-a02a-a74dba2afee8.jpg",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "dal-tadka",
+    "name": "Dal Tadka",
+    "category": "Veg Main Course",
+    "price": 169,
+    "veg": true,
+    "description": "Yellow lentils with tempered spices.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/38f154fe-bfb1-472f-bfb6-c9457e5a2486_b700ab5a-9ba4-44a8-b633-58a9be4f1391.jpeg",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "rajma-special",
+    "name": "Rajma Special",
+    "category": "Veg Main Course",
+    "price": 159,
+    "veg": true,
+    "description": "Kidney beans in spiced gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/bea66c28-7bd9-4801-95c3-96d79fe90c26_2f603295-b2c2-40cd-889c-33f3998da760.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chole-special",
+    "name": "Chole Special",
+    "category": "Veg Main Course",
+    "price": 159,
+    "veg": true,
+    "description": "Chickpeas with onion and tomato.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/7ae3e0b6-cb7b-4e1a-b9ec-272b5fff298b_56af3db7-2281-43dc-b52d-67505eb36b8c.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "egg-curry",
+    "name": "Egg Curry",
+    "category": "Non-veg Main Course",
+    "price": 159,
+    "veg": false,
+    "description": "Eggs in onion-tomato gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/ec180174-fb2e-4e16-a6bc-7d6d3cb80a04_58ad2138-a938-4d50-9003-bfee91ce5ba5.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-curry",
+    "name": "Chicken Curry",
+    "category": "Non-veg Main Course",
+    "price": 359,
+    "veg": false,
+    "description": "Chicken in onion-tomato gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/c3c943b8-27f1-4ba8-8ce5-61eddab79ad8_4a0b50c9-b509-497d-9397-d74164391a28.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "butter-chicken",
+    "name": "Butter Chicken",
+    "category": "Non-veg Main Course",
+    "price": 359,
+    "veg": false,
+    "description": "Chicken in creamy tomato-butter gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/dcf17278-bcf8-4c21-8d04-554f4c45ab31_ab85f6cc-1f3d-40f2-96af-8ad04627279b.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "rara-chicken",
+    "name": "Rara Chicken",
+    "category": "Non-veg Main Course",
+    "price": 399,
+    "veg": false,
+    "description": "Chicken pieces and minced chicken.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/2855667d-7049-4504-b537-4b5f55bb9eb3_044eb179-e358-430d-b6a7-598cb904e149.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "kadhai-chicken",
+    "name": "Kadhai Chicken",
+    "category": "Non-veg Main Course",
+    "price": 359,
+    "veg": false,
+    "description": "Chicken with capsicum and onions.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/5dfbd79e-2ba7-4cd3-bf43-70f2350232b2_d05ef3ba-c116-4d76-b71c-961b2795e1b5.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "butter-naan",
+    "name": "Butter Naan",
+    "category": "Breads",
+    "price": 60,
+    "veg": true,
+    "description": "Tandoor bread brushed with butter.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/8ce3164c-0123-4f55-9301-45656822c97a_51abdf2d-4ced-4ea5-bae3-d61bf80d3e25.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "garlic-naan",
+    "name": "Garlic Naan",
+    "category": "Breads",
+    "price": 70,
+    "veg": true,
+    "description": "Naan with garlic and butter.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/24/5e993bd4-0977-477b-954d-df7660df0f28_b9457eb0-a0d6-4afd-8eac-1fa8169db744.jpg",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "plain-naan",
+    "name": "Plain Naan",
+    "category": "Breads",
+    "price": 50,
+    "veg": true,
+    "description": "Leavened bread from the tandoor.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/bcd0b712-4513-4173-aae8-87cb067dee76_646f5243-3e85-453b-b6b5-b3613d247a03.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "missi-roti",
+    "name": "Missi Roti",
+    "category": "Breads",
+    "price": 35,
+    "veg": true,
+    "description": "Wheat and gram-flour flatbread.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/00a1e825-96a9-4d2b-ad81-103975e8d220_b4ed3955-f4c7-484b-afba-684ec2b32e8a.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "lachha-paratha",
+    "name": "Lachha Paratha",
+    "category": "Breads",
+    "price": 30,
+    "veg": true,
+    "description": "Layered whole-wheat flatbread.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/34d65d20-6dc9-4d8b-bf75-d3e73f79fa52_b044d93a-2439-435f-9ca8-d88f37403308.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "tandoori-butter-roti",
+    "name": "Tandoori Butter Roti",
+    "category": "Breads",
+    "price": 18,
+    "veg": true,
+    "description": "Tandoor roti with butter.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/be7a4b32-0575-4557-ac4c-00ebaa707086_93ba02e5-2b04-4487-a6bc-f3457934318a.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "tawa-roti",
+    "name": "Tawa Roti",
+    "category": "Breads",
+    "price": 16,
+    "veg": true,
+    "description": "Whole-wheat roti from the tawa.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/d8d1a7d5-7982-49d3-b7ec-e52ea3e49001_3a440af3-4cb2-44f1-b22f-30a1870b1d59.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-curry-rice",
+    "name": "Chicken Curry Rice",
+    "category": "Rice Combos",
+    "price": 259,
+    "veg": false,
+    "description": "Chicken curry with basmati rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/1fbe2d55-3505-4cc7-93c3-a3ddbcd0fb4e_fb9c4871-8c93-4033-989c-deaa1f14ffad.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "egg-rice-combo",
+    "name": "Egg Rice Combo",
+    "category": "Rice Combos",
+    "price": 199,
+    "veg": false,
+    "description": "Rice paired with egg preparation.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/70e9438c-6d1a-485d-99c7-3a3f3588c4bf_5153c14f-1df7-48f5-890f-5a86d797041b.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "rajma-rice",
+    "name": "Rajma Rice",
+    "category": "Rice Combos",
+    "price": 149,
+    "veg": true,
+    "description": "Kidney-bean curry with rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/b44cf1b6-775a-4892-943d-491cabf96f2c_25e9b886-cbd2-4748-bb29-a1a3f5626733.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "dal-makhani-with-rice",
+    "name": "Dal Makhani With Rice",
+    "category": "Rice Combos",
+    "price": 159,
+    "veg": true,
+    "description": "Dal makhani with basmati rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/f51021d8-77f9-493f-9563-bf0dae7ead8d_e0262fe2-f513-4587-afdd-9703c59211f3.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "kadhi-rice",
+    "name": "Kadhi Rice",
+    "category": "Rice Combos",
+    "price": 149,
+    "veg": true,
+    "description": "Kadhi pakoda with rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/cc558044-b3a5-40be-b1e2-0c0c81c429dc_d1e3e597-4f42-4250-88e3-d04047ad9282.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chole-rice",
+    "name": "Chole Rice",
+    "category": "Rice Combos",
+    "price": 149,
+    "veg": true,
+    "description": "Chickpea curry with rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/25/7ac4bd57-57bc-455b-b4f2-f74078ae7c7f_f6cc87d1-afd5-4ba8-8284-8570f73e536f.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chilli-paneer-gravy",
+    "name": "Chilli Paneer Gravy",
+    "category": "Chinese Veg",
+    "price": 249,
+    "veg": true,
+    "description": "Paneer in Indo-Chinese gravy.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/302cc9ce-8574-44ae-8d1c-337ac0ec52f4_904425c0-52ce-42be-8f22-3d7127432bcc.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chilli-paneer-dry",
+    "name": "Chilli Paneer Dry",
+    "category": "Chinese Veg",
+    "price": 249,
+    "veg": true,
+    "description": "Paneer tossed in chilli sauce.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/0cb41024-cf8b-46fb-987e-185537ab6bd2_2e2843f9-63e6-45d2-8d02-ddd924398d72.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "honey-chilli-potato",
+    "name": "Honey Chilli Potato",
+    "category": "Chinese Veg",
+    "price": 209,
+    "veg": true,
+    "description": "Potatoes with sweet-chilli glaze.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/7d52cb9a-f85b-4d21-b11f-01d565a626e9_6cbe72bb-3ec2-44da-ae12-7f24212c7dda.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "veg-noodles",
+    "name": "Veg Noodles",
+    "category": "Chinese Veg",
+    "price": 179,
+    "veg": true,
+    "description": "Noodles stir-fried with vegetables.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/413a40e8-da55-4e23-a19c-fe2399428f3b_0a8d6f4c-53df-4fad-b6e6-b58aeb1819e0.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "category": "Chinese Non-veg",
+    "price": 229,
+    "veg": false,
+    "description": "Rice stir-fried with chicken.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/fe0c19df-f24f-4fa4-8d18-7d6203ee3306_43d6548e-455d-4705-b9b8-2e759a570af5.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-noodles",
+    "name": "Chicken Noodles",
+    "category": "Chinese Non-veg",
+    "price": 229,
+    "veg": false,
+    "description": "Noodles stir-fried with chicken.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/8d5b8b1b-40ee-4912-8c75-559867e35987_60edb638-9f75-4b0a-b9ea-c2513660f747.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "chicken-biryani",
+    "name": "Chicken Biryani",
+    "category": "Rice & Biryani",
+    "price": 299,
+    "veg": false,
+    "description": "Chicken layered with spiced rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/fbc1324c-22aa-4481-87f8-60eef6b0fa45_7f8e4e86-07a0-4bd0-9eef-96e238588e6e.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "plain-rice",
+    "name": "Plain Rice",
+    "category": "Rice & Biryani",
+    "price": 99,
+    "veg": true,
+    "description": "Steamed basmati rice.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/af6df7e8-02eb-4880-87d1-0f7f25b56905_5b92235a-8dd9-421d-b2c9-baa55f82408a.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "jeera-rice",
+    "name": "Jeera Rice",
+    "category": "Rice & Biryani",
+    "price": 129,
+    "veg": true,
+    "description": "Basmati rice tempered with cumin.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/b22659a0-eb55-4b5c-bcd6-6d7cfe31488e_109f0232-2652-45e5-854b-31a908ccced9.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "malai-chaap",
+    "name": "Malai Chaap",
+    "category": "Veg Tandoori Snacks",
+    "price": 249,
+    "veg": true,
+    "description": "Soya chaap with creamy marinade.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/c9404793-33f2-4cdd-bb56-2522ca65e843_bf5de0ec-fe14-4c9d-8072-c16c676d54b3.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  },
+  {
+    "id": "paneer-tikka",
+    "name": "Paneer Tikka",
+    "category": "Veg Tandoori Snacks",
+    "price": 249,
+    "veg": true,
+    "description": "Marinated paneer cooked on the grill.",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/19f077d8-a178-46a9-9727-3c39f939565d_e76f2b31-7005-46ab-9c4c-24f76cfcc806.png",
+    "sourceUrl": "https://www.swiggy.com/city/gurgaon/food-expresso-sector-31-rest32094"
+  }
+]

@@ -1,0 +1,132 @@
+@font-face {
+  font-family: Jakarta;
+  src: url('/fonts/jakarta.ttf');
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jakarta;
+  src: url('/fonts/jakarta-bold.ttf');
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Campaign;
+  src: url('/fonts/anton.ttf');
+  font-display: swap;
+}
+@font-face {
+  font-family: Pen;
+  src: url('/fonts/kalam.ttf');
+  font-display: swap;
+}
+.fe-app,
+.fe-app :is(h1, h2, h3, .modal),
+.admin-app,
+.admin-app :is(button, select, input, h1, h2, h3) {
+  font-family: Jakarta, system-ui, sans-serif;
+}
+.fe-app {
+  --red: #db233d;
+  --ink: #201c1c;
+  --paper: #fffdfb;
+  --line: #f1eae5;
+}
+.fe-app button {
+  text-decoration: none;
+}
+.fe-app .fe-desktop-nav button.active {
+  border-color: transparent;
+  color: var(--red);
+}
+.fe-app .fe-search {
+  box-shadow: 0 4px 22px #9918200b;
+  border: 1px solid #ede7e5;
+}
+.fe-app .tableHero {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  isolation: isolate;
+}
+.fe-app .tableStory {
+  display: block;
+  width: 100%;
+  padding: 0;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: transparent;
+  touch-action: pan-y;
+}
+.tableStory img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: fePhoto 5.9s ease-out both;
+}
+.tableHero.held img {
+  animation-play-state: paused;
+}
+.tableRail {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none;
+  background: linear-gradient(transparent, #16040460);
+  height: 12%;
+}
+.fe-app .tableRail button {
+  background: none;
+  padding: 16px 6px 12px;
+  pointer-events: auto;
+}
+.tableRail i {
+  display: block;
+  background: #ffffff8c;
+  width: 6px;
+  height: 6px;
+  border-radius: 8px;
+  transition: width 0.23s;
+}
+.tableRail [aria-pressed='true'] i {
+  width: 18px;
+  background: white;
+}
+@keyframes fePhoto {
+  0% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  9% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.009);
+  }
+}
+@media (max-width: 650px) {
+  .fe-app .tableHero {
+    border-radius: 17px;
+  }
+  .fe-app .tableRail button {
+    padding: 13px 5px 8px;
+  }
+  .tableRail i {
+    height: 5px;
+    width: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tableHero * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

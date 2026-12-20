@@ -1,0 +1,18 @@
+Local variable fonts for Food Expresso
+Retrieved 2026-11-28 from the official Google Fonts repository.
+
+BricolageGrotesque-variable.ttf
+Original file: BricolageGrotesque[opsz,wdth,wght].ttf
+Axes: optical size, width, weight
+Source: https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque
+Download: https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz%2Cwdth%2Cwght%5D.ttf
+License: SIL Open Font License 1.1, retained in BricolageGrotesque-OFL.txt
+
+Manrope-variable.ttf
+Original file: Manrope[wght].ttf
+Axes: weight
+Source: https://github.com/google/fonts/tree/main/ofl/manrope
+Download: https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf
+License: SIL Open Font License 1.1, retained in Manrope-OFL.txt
+
+Files were downloaded unchanged. Only local filenames were shortened.

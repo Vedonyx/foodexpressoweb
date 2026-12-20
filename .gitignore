@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env*
+*.tsbuildinfo
+.expo/
+dist/
+android/
+ios/
+expo-env.d.ts
+*.jks
+*.p8
+*.keystore
+*.log

@@ -1,0 +1,79 @@
+/* Readable labels and generous touch targets across both experiences. */
+body{font-size:16px}
+.button{font-size:14px}.text-link{font-size:13px}.eyebrow{font-size:11px}
+.announcement,.announcement button{font-size:12px}
+.desktop-nav{gap:20px}.desktop-nav button{font-size:14px}
+.location small{font-size:10px}.location strong{font-size:12px}.header-cart{font-size:13px}
+.hero-copy>p{font-size:16px}.hero-buttons .button{font-size:14px}.hero-buttons .text-link{font-size:13px}
+.hero-notes{font-size:12px}.hero-meal-label strong{font-size:14px}.hero-meal-label small{font-size:12px}
+.section-heading>.text-link{font-size:13px}.category-item strong{font-size:14px}
+.meal-meta{font-size:12px}.meal-spice{font-size:11px}.meal-body>p{font-size:14px;line-height:1.6;min-height:44px}
+.meal-name{font-size:22px}.meal-tag{font-size:10px}.add-button{font-size:12px;min-height:36px}
+.meal-bottom>strong{font-size:20px}.meal-body{padding:18px}.favourite{width:34px;height:34px}
+.quantity{height:36px}.quantity button{height:34px;width:30px}.quantity>span{font-size:13px}
+.club-banner-copy .eyebrow{font-size:11px}.club-banner-copy>p{font-size:15px}.check-item{font-size:12px}
+.club-banner-copy .button{font-size:14px}.club-banner-art>span{font-size:10px}.little-days>span{font-size:10px}
+.work-strip p{font-size:14px}.work-strip .button{font-size:13px}.work-strip h3{font-size:24px}
+.customer-footer>div:first-child p,.customer-footer>div:nth-child(2),.customer-footer>div:nth-child(2) a{font-size:12px}
+.prototype-note{font-size:12px}.agency-credit{font-size:11px}.page-intro p{font-size:15px}
+.menu-toolbar .button,.menu-toolbar select,.filter-tabs button,.results-count,.search-field input{font-size:13px}
+.badge{font-size:12px}.field{font-size:14px}.field input,.field textarea,.field select{font-size:15px}
+.detail-text{font-size:15px}.detail-title p{font-size:14px}.detail-facts{font-size:13px}.allergen-note{font-size:13px}
+.small-note{font-size:12px}.demo-callout{font-size:13px}.checkout-steps{font-size:13px}
+.cart-line strong{font-size:14px}.cart-line small{font-size:12px}.offer-box{font-size:14px}.offer-box p{font-size:12px}
+.bill>div,.order-summary>div{font-size:14px}.bill>small{font-size:12px}.bill .button{font-size:13px}
+.points-check{font-size:13px}.points-check small{font-size:11px}.address-option{font-size:14px}.address-option small{font-size:12px}
+.payment-options{font-size:14px}.club-intro p{font-size:15px}.subscription-header p{font-size:13px}
+.subscription-header .button{font-size:13px}.day-meal>small{font-size:11px}.day-meal>strong{font-size:13px}
+.day-meal>span,.day-meal button{font-size:12px}.day-meal button{min-height:34px}.day-meal select{font-size:12px}
+.day-meal>div{gap:14px}.plan-option>small{font-size:12px}.plan-option p{font-size:14px}
+.plan-option>span:last-of-type,.plan-option>strong small,.plan-popular{font-size:12px}
+.section-subtitle{font-size:14px}.plan-total small{font-size:12px}.club-page>.text-link{font-size:13px}
+.order-card-top strong{font-size:14px}.order-card-top small,.order-food small{font-size:12px}
+.order-food strong{font-size:15px}.order-actions .button{font-size:13px}.tracking-banner p{font-size:13px}
+.tracking-steps li{font-size:11px}.delivery-detail{font-size:14px}.profile-card p{font-size:14px}
+.profile-links strong{font-size:16px}.profile-links small,.preferences p{font-size:13px}.preferences select{font-size:15px}
+.loyalty-card>p{font-size:14px}.loyalty-card>small{font-size:12px}.loyalty-card>span{font-size:11px}
+.saved-address strong{font-size:15px}.saved-address p{font-size:14px}.saved-address small,.saved-address .text-link{font-size:12px}
+.notification-item p,.admin-link{font-size:14px}.week-picker{display:flex;align-items:center;justify-content:flex-end;gap:16px;margin-top:16px;font-size:12px}
+.week-picker button{border:1px solid var(--line);background:#fffaf0;border-radius:6px;padding:8px 12px;color:var(--red);font-weight:650;font-size:12px}
+.week-picker span{color:var(--muted)}
+.admin-app{font-size:14px}.admin-sidebar{width:248px}.admin-shell{margin-left:248px}
+.admin-sidebar nav button{font-size:14px;min-height:44px;gap:11px}.nav-group{font-size:11px;letter-spacing:1px}
+.workspace-switch strong{font-size:13px}.workspace-switch small{font-size:11px}.workspace-icon{font-size:13px}
+.workspace-demo strong,.operator strong{font-size:12px}.workspace-demo small,.operator small{font-size:11px}
+.sidebar-bottom>a{font-size:13px}.breadcrumb{font-size:12px}.admin-search{font-size:12px}
+.admin-page-title .eyebrow{font-size:10px}.admin-page-title p{font-size:13px}.page-actions .button,.page-actions select{font-size:12px}
+.overview-notice{font-size:12px}.kitchen-live{font-size:12px}.overview-notice>button{font-size:12px}
+.stat-card>div{font-size:13px}.stat-card>p{font-size:12px}.stat-card>strong{font-size:34px}
+.panel-heading h2,.quick-panel h2{font-size:15px}.panel-heading p{font-size:12px}.chart-legend{font-size:12px}
+.chart-accessible span,.chart-accessible strong{font-size:11px}.today-card .eyebrow{font-size:10px}
+.today-card p,.today-card>button{font-size:12px}.today-card p{max-width:170px}.today-food{bottom:62px;opacity:.9}
+.data-table{font-size:13px}.data-table th{font-size:12px;padding:13px 16px}.data-table td{padding:18px 16px}
+.data-table td>small{font-size:11px}.table-link{font-size:13px}.table-customer{font-size:12px}
+.table-customer i{font-size:9px}.data-table .badge{font-size:11px}.recent-orders .panel-heading .text-link{font-size:12px}
+.recent-orders .data-table th:nth-child(4),.recent-orders .data-table td:nth-child(4){display:none}
+.attention-item strong{font-size:13px}.attention-item p,.attention-item .text-link{font-size:12px}
+.quick-quote{font-size:21px}.quick-panel{min-width:225px}.overview-bottom{grid-template-columns:minmax(0,3.5fr) minmax(225px,1fr)}
+.panel-toolbar .search-field input,.panel-toolbar select,.panel-toolbar .button{font-size:13px}
+.panel-toolbar.standalone .filter-tabs button{font-size:12px}.admin-product-image .badge{font-size:11px}
+.admin-product-info>span{font-size:12px}.admin-product-info p{font-size:13px;min-height:40px}
+.product-inventory{font-size:13px}.product-card-actions .button{font-size:12px}
+.kitchen-summary>span{font-size:14px}.kitchen-summary>p{font-size:13px}.kitchen-column h3{font-size:13px}
+.kitchen-columns{grid-template-columns:repeat(5,minmax(215px,1fr))}.kitchen-ticket>strong{font-size:14px}
+.kitchen-ticket>small,.ticket-note{font-size:12px}.kitchen-ticket li{font-size:13px}.kitchen-ticket .button{font-size:12px}
+.queue-empty{font-size:13px}.table-actions{flex-direction:column;gap:5px;align-items:start}.table-actions .text-link{font-size:12px}
+.customer-name strong{font-size:13px}.customer-name small{font-size:12px}.loyalty-admin-banner p{font-size:14px}
+.loyalty-admin-banner .button,.loyalty-admin-banner>div:last-child span{font-size:12px}
+.coupon-card>p,.coupon-actions .text-link{font-size:13px}.lead-card>p{font-size:13px;overflow-wrap:anywhere}
+.lead-facts{font-size:12px}.lead-card>small{font-size:11px}.automation-intro p{font-size:13px}
+.rule-step small{font-size:10px}.rule-step strong{font-size:13px}.automation-bottom .text-link{font-size:12px}
+.settings-panel .field>span{font-size:13px}.settings-note p,.reset-panel p{font-size:14px}
+.settings-note .text-link,.reset-panel .button{font-size:13px}.activity-item strong{font-size:14px}
+.activity-item small{font-size:12px}.admin-footer{font-size:11px}.checkbox-label{font-size:14px}
+.customer-history strong,.customer-history b{font-size:14px}.customer-history small{font-size:12px}
+.global-results>button{font-size:14px}.global-results small{font-size:12px}
+@media(max-width:1200px){.admin-sidebar{width:226px}.admin-shell{margin-left:226px}.admin-sidebar nav button{font-size:13px}.overview-bottom{grid-template-columns:1fr}.stat-card>p{font-size:11px}.desktop-nav{gap:13px}.desktop-nav button{font-size:12px}.customer-header{gap:18px}.hero-notes{gap:17px;font-size:11px}}
+@media(max-width:960px){.admin-sidebar{width:212px}.admin-shell{margin-left:212px}.admin-sidebar nav button{font-size:12px}.workspace-switch strong{font-size:12px}.workspace-switch small{font-size:10px}.admin-page-title p{font-size:12px}.meal-name{font-size:21px}.home-grid .meal-name{font-size:19px}.home-grid .meal-body>p{font-size:12px}.home-grid .meal-meta{font-size:11px}.home-grid .add-button{font-size:10px}.club-banner-copy>p{font-size:13px}.work-strip .button{font-size:12px}.day-meal>strong{font-size:12px}.day-meal button{font-size:11px}.week-meals{grid-template-columns:repeat(5,minmax(120px,1fr));overflow:auto}.subscription-header .eyebrow{font-size:10px}}
+@media(max-width:700px){.announcement,.announcement button{font-size:10px}.announcement{padding-left:16px;padding-right:16px}.customer-header{gap:10px}.location small{font-size:9px}.location strong{font-size:11px;max-width:140px}.location{margin-left:2px}.header-cart{margin-left:1px}.header-cart>b{font-size:10px}.hero-copy .eyebrow{font-size:10px;letter-spacing:1px}.hero-copy>p{font-size:15px;max-width:330px}.hero-buttons .button{font-size:12px;padding:14px}.hero-buttons .text-link{font-size:12px}.hero-buttons{gap:14px}.hero-notes{font-size:10px;gap:16px;flex-wrap:wrap}.hero-meal-label strong{font-size:13px}.hero-meal-label small{font-size:11px}.hero-meal-label{min-width:220px}.section-heading .eyebrow{font-size:10px;letter-spacing:1px}.section-heading>.text-link{font-size:11px;white-space:normal;text-align:right}.section-heading h2{font-size:27px}.category-item strong{font-size:12px}.categories{grid-template-columns:repeat(6,90px);gap:8px}.meal-body,.home-grid .meal-body{padding:13px 11px}.meal-name,.home-grid .meal-name{font-size:20px;min-height:42px}.meal-body>p,.home-grid .meal-body>p{font-size:12px;min-height:38px}.meal-meta,.home-grid .meal-meta{font-size:10px}.meal-tag{font-size:8px}.add-button,.home-grid .add-button{font-size:11px;padding:7px;gap:7px;min-height:35px}.meal-bottom>strong,.home-grid .meal-bottom>strong{font-size:19px}.favourite{width:29px;height:29px}.quantity{height:34px}.quantity button{width:24px;height:32px}.quantity>span{font-size:12px}.club-banner-copy .eyebrow{font-size:10px}.club-banner-copy>p{font-size:14px}.check-item{font-size:12px}.club-banner-copy .button{font-size:13px}.club-banner-art>span{font-size:9px}.little-days>span{font-size:8px}.work-strip p{font-size:13px}.work-strip h3{font-size:23px}.work-strip .button{font-size:12px;margin-left:0;width:100%}.customer-footer{grid-template-columns:1fr 1fr}.customer-footer>div:first-child p{font-size:11px}.customer-footer>div:nth-child(2),.customer-footer>div:nth-child(2) a{font-size:12px}.prototype-note{font-size:11px}.agency-credit{font-size:10px}.mobile-nav{padding:10px 8px}.mobile-nav>button{font-size:10px;min-height:46px;min-width:54px}.mobile-nav>button>svg{height:21px;width:21px}.mobile-cart-strip{font-size:13px;bottom:96px}.toast{font-size:13px;bottom:165px}.page-intro .eyebrow{font-size:10px}.page-intro p{font-size:14px}.menu-toolbar .button,.menu-toolbar select,.filter-tabs button,.results-count{font-size:12px}.search-field input{font-size:14px}.meal-card .badge{font-size:10px}.club-intro{min-height:380px}.club-intro .eyebrow{font-size:10px}.club-intro p{font-size:14px;max-width:240px}.club-intro .banner-benefits{max-width:210px;gap:10px}.club-intro .check-item{font-size:11px}.club-price-stamp{bottom:21px;right:15px}.subscription-header .eyebrow{font-size:10px;letter-spacing:.5px}.subscription-header p{font-size:12px}.subscription-header .button{font-size:12px;min-height:42px}.subscription-header .badge{font-size:11px}.week-meals{grid-template-columns:repeat(5,145px);gap:11px}.day-meal>small{font-size:11px}.day-meal>strong{font-size:13px}.day-meal>span{font-size:11px}.day-meal button{font-size:12px;min-height:36px}.plan-option>small{font-size:11px}.plan-option p{font-size:13px}.plan-option>span:last-of-type{font-size:12px}.plan-option>strong>small{font-size:11px}.plan-popular{font-size:10px}.planner-controls .field>span{font-size:12px}.planner-controls input,.planner-controls select{font-size:13px}.section-subtitle{font-size:14px}.plan-total small{font-size:12px}.plan-total .button{font-size:14px}.club-page>.text-link{font-size:12px}.week-picker{justify-content:space-between;gap:8px;font-size:11px}.week-picker button{font-size:11px;padding:8px;min-height:36px}.order-card-top strong{font-size:14px}.order-card-top small{font-size:12px}.order-food strong{font-size:14px}.order-food small{font-size:12px}.order-actions .button{font-size:13px}.profile-links small{font-size:12px}.loyalty-card>p{font-size:14px}.small-note{font-size:12px}.demo-callout{font-size:12px}.detail-text{font-size:15px}.two-fields .field>span{font-size:12px}.field input,.field select,.field textarea{font-size:16px}.admin-sidebar{width:248px}.admin-shell{margin-left:0}.admin-sidebar nav button{font-size:14px}.admin-sidebar .workspace-switch strong{font-size:13px}.admin-sidebar .workspace-switch small{font-size:11px}.admin-sidebar .operator strong{font-size:12px}.admin-sidebar .operator small{font-size:11px}.breadcrumb{font-size:12px}.admin-page-title .eyebrow{font-size:10px}.admin-page-title p{font-size:13px}.page-actions .button,.page-actions select{font-size:12px}.stat-card>div{font-size:12px}.stat-card>p{font-size:11px}.kitchen-live{font-size:11px}.overview-notice>button{font-size:11px}.panel-heading h2{font-size:14px}.panel-heading p{font-size:12px}.panel-heading>.text-link{font-size:11px!important}.data-table td{font-size:13px}.data-table th{font-size:12px}.data-table td>small{font-size:11px}.table-link{font-size:13px}.data-table .badge{font-size:11px}.panel-toolbar .search-field input,.panel-toolbar select,.panel-toolbar .button{font-size:13px}.admin-product-info h3{font-size:22px;min-height:46px}.admin-product-info>span{font-size:11px}.admin-product-info p{font-size:12px;min-height:44px}.admin-product-image .badge{font-size:10px}.product-inventory{font-size:12px}.product-card-actions .button{font-size:12px}.panel-toolbar.standalone .filter-tabs button{font-size:12px}.admin-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.automation-card h3{font-size:26px}.automation-intro p{font-size:13px}.automation-bottom .text-link{font-size:12px}.rule-step strong{font-size:14px}.rule-step small{font-size:11px}.lead-card>p{font-size:14px}.lead-facts{font-size:13px}.lead-card>small{font-size:11px}.coupon-card>p,.coupon-actions .text-link{font-size:13px}.settings-note p,.reset-panel p{font-size:14px}.settings-panel .field>span{font-size:13px}.activity-item strong{font-size:14px}.activity-item small{font-size:12px}.admin-footer{font-size:11px}.table-actions .text-link{font-size:12px}.kitchen-ticket>strong{font-size:14px}.kitchen-ticket>small{font-size:12px}.kitchen-ticket li{font-size:14px}.kitchen-ticket .button{font-size:12px}.checkbox-label{font-size:14px}.tracking-steps{grid-template-columns:repeat(2,1fr)}.tracking-steps li{font-size:12px}.profile-links strong{font-size:16px}.preferences p{font-size:13px}.saved-address .text-link{font-size:12px}.admin-app .toast{bottom:25px}}
+@media(max-width:370px){.hero-buttons .button{font-size:11px;padding:12px}.hero-buttons .text-link{font-size:11px}.hero-copy .eyebrow{font-size:9px}.hero-notes{gap:10px;font-size:9px}.location strong{max-width:117px;font-size:10px}.section-heading h2{font-size:24px}.section-heading>.text-link{font-size:10px}.meal-name,.home-grid .meal-name{font-size:19px}.meal-bottom>strong,.home-grid .meal-bottom>strong{font-size:18px}.add-button,.home-grid .add-button{font-size:10px;gap:4px}.plan-option>strong{font-size:28px}.club-price-stamp{width:95px;height:95px}.club-intro .check-item{font-size:10px}.admin-product-grid{grid-template-columns:1fr}.stat-card>div{font-size:11px}.stat-card>p{font-size:11px}.overview-notice>button{font-size:10px}.kitchen-live{font-size:10px}}
