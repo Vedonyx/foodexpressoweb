@@ -80,11 +80,12 @@ export function CampaignHero({
       >
         <img
           key={t.id}
-          src={'/images/hero/table-' + t.id + '.jpg'}
+          src={t.dish.image}
           fetchPriority="high"
           alt={t.dish.name}
           draggable={false}
         />
+        <span style={{position:"absolute",inset:"auto 0 0",padding:"18px 20px 40px",background:"linear-gradient(transparent,#140907d9)",color:"white",textAlign:"left",fontSize:"clamp(16px,3vw,30px)",fontWeight:800}}>{t.dish.name} · {money(t.dish.price)}{!!t.dish.discountPercent&&" · "+t.dish.discountPercent+"% OFF"}</span>
       </button>
       {n > 1 && (
         <div className="tableRail">

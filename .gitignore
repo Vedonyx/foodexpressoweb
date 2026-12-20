@@ -12,3 +12,5 @@ expo-env.d.ts
 *.p8
 *.keystore
 *.log
+.env.local
+!.env.example

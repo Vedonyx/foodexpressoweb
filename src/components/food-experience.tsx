@@ -1,8 +1,8 @@
 'use client';
-import {CampaignHero} from './campaign-hero';
+import { HomeDiscovery } from './home-discovery';
 import { bagOptions, scheduledDays, deliveryLabel, lunchSlots } from '@/lib/checkout';
 import MonthlyPlanner from './monthly-planner';
-import { useState } from 'react';
+import { useEffect,useRef,useState } from 'react';
 
 import {
   Home,
@@ -44,19 +44,10 @@ const categories = [
   'Chinese',
   'Tandoori',
   'Rice & biryani',
-];
-const categoryImages = [
-  'veg-thali',
-  'deluxe-thali',
-  'rajma-rice',
-  'kadhai-paneer',
-  'garlic-naan',
-  'veg-noodles',
-  'paneer-tikka',
-  'chicken-biryani',
+  'Sides',
 ];
 export default function FoodExperience() {
-  const { state, setState, addToCart, changeQty, toast } = useStore();
+  const { state, setState,save, addToCart, changeQty, toast,signOut } = useStore();
   const [tab, setTab] = useState<Tab>('home');
   const [search, setSearch] = useState('');
   const [category, setCategory] = useState('All');
@@ -67,7 +58,8 @@ export default function FoodExperience() {
   const [extras, pick] = useState<string[]>([]);
   const [sort, setSort] = useState('Recommended');
   const [filters, setFilters] = useState(false);
-  const [detail, setDetail] = useState<Product | null>(null);
+  const [selectedDetail, setDetail] = useState<Product | null>(null);
+  const detail=selectedDetail?state.products.find(p=>p.id===selectedDetail.id)??selectedDetail:null;
   const [sheet, setSheet] = useState('');
   const [order, setOrder] = useState<Order | null>(null);
 
@@ -90,11 +82,10 @@ export default function FoodExperience() {
     setTab(t);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-  const choose = (c: string) => {
+  const choose = (c: string, maxPrice?:number) => {
     setCategory(c);
-    setUnder(false);
+    setUnder(maxPrice===200);
     setDiet('All');
-    setUnder(false);
     setSearch('');
     go('menu');
   };
@@ -135,7 +126,7 @@ export default function FoodExperience() {
           >
             <Heart size={18} fill={state.favourites.includes(p.id) ? 'currentColor' : 'none'} />
           </button>
-          {p.category === 'Thalis' && <span className="fe-photo-label">Complete meal</span>}
+          {p.discountPercent?<span className="fe-photo-label">{p.discountPercent}% OFF</span>:p.category === 'Thalis' && <span className="fe-photo-label">Complete meal</span>}
         </div>
         <div className="fe-dish-info">
           <div className="fe-micro">
@@ -151,7 +142,7 @@ export default function FoodExperience() {
           >
             {p.name}
           </button>
-          <p>{p.contents}</p>
+          <p>{p.description===p.name?p.contents:p.description+' · '+p.contents}</p>
           {p.category === 'Thalis' && (
             <button
               className="fe-included"
@@ -164,7 +155,7 @@ export default function FoodExperience() {
             </button>
           )}
           <div className="fe-dish-bottom">
-            <b>{money(p.price)}</b>
+            <b>{money(p.price)}{!!p.discountPercent&&<small style={{marginLeft:6,textDecoration:'line-through',color:'#777'}}>{money(p.listPrice??p.price)}</small>}</b>
             {!p.available || p.stock < 1 ? (
               <span className="fe-muted">Sold out</span>
             ) : qty ? (
@@ -189,7 +180,7 @@ export default function FoodExperience() {
     orders: ['Your orders', 'Track a meal or bring back a favourite.'],
   };
   return (
-    <div className={tab === 'cart' ? 'fe-app fe-shopping' : 'fe-app'}>
+    <div className={tab === 'cart' ? 'fe-app fe-shopping' : tab === 'home' ? 'fe-app fe-home-page' : 'fe-app'}>
       <header className="fe-header">
         <button className="fe-brand-button" onClick={() => go('home')}>
           <Logo />
@@ -316,90 +307,16 @@ export default function FoodExperience() {
             )}
           </>
         )}
-        {tab === 'home' && (
-          <>
-            <CampaignHero items={items} busy={!!detail||!!sheet||filters} open={p=>{pick([]);setDetail(p)}}/>
-            <div className="fe-section-heading">
-              <h2>What are you in the mood for?</h2>
-              <button onClick={() => choose('All')}>Full menu</button>
-            </div>
-            <div className="fe-category-rail">
-              {categories.slice(1).map((c, i) => (
-                <button key={c} onClick={() => choose(c)}>
-                  <span>
-                    <img src={'/images/menu/' + categoryImages[i + 1] + '.jpg'} alt="" />
-                  </span>
-                  {c === 'Rice bowls' ? 'Rice combos' : c}
-                </button>
-              ))}
-            </div>
-            <div className="fe-moods">
-              <button onClick={() => choose('Thalis')}>
-                <UtensilsCrossed size={21} />
-                <span>
-                  A full meal<small>Thalis, made complete</small>
-                </span>
-              </button>
-              <button onClick={() => choose('Rice bowls')}>
-                <Leaf size={21} />
-                <span>
-                  Comfort in a bowl<small>Rajma, chole & more</small>
-                </span>
-              </button>
-              <button onClick={() => setSheet('work')}>
-                <BriefcaseBusiness size={21} />
-                <span>
-                  Lunch for the team<small>Office meal enquiries</small>
-                </span>
-              </button>
-            </div>
-            <div className="fe-section-heading">
-              <div>
-                <p className="fe-eyebrow">THE THALI EDIT</p>
-                <h2>A little of everything you love.</h2>
-              </div>
-              <button onClick={() => choose('Thalis')}>View all thalis</button>
-            </div>
-            <div className="fe-grid fe-home-grid">
-              {['veg-thali', 'special-veg-thali', 'butter-chicken-thali', 'amritsari-thali']
-                .map((id) => items.find((x) => x.id === id))
-                .filter((p): p is Product => !!p)
-                .map((p) => (
-                  <Card key={p.id} p={p} />
-                ))}
-            </div>
-            <section className="fe-club-banner">
-              <div className="fe-club-icon">
-                <CalendarDays size={30} />
-              </div>
-              <div>
-                <span className="fe-eyebrow">MAKE LUNCH A HABIT</span>
-                <h2>Your calendar. Your lunch.</h2>
-                <p>Choose your meal count, skip busy days and enjoy a surprise every week.</p>
-              </div>
-              <button className="fe-primary" onClick={() => go('plan')}>
-                Explore Lunch Club
-              </button>
-            </section>
-            <div className="fe-section-heading">
-              <h2>For your next comfort craving.</h2>
-              <button onClick={() => choose('All')}>Explore menu</button>
-            </div>
-            <div className="fe-grid fe-home-grid">
-              {['rajma-rice', 'kadhai-paneer', 'paneer-tikka', 'chole-rice']
-                .map((id) => items.find((x) => x.id === id))
-                .filter((p): p is Product => !!p)
-                .map((p) => (
-                  <Card key={p.id} p={p} />
-                ))}
-            </div>
-            <div className="fe-signoff">
-              <span>Good food belongs in your everyday.</span>
-              <Logo small />
-              <p>From our kitchen in Gurugram, to your lunch break.</p>
-            </div>
-          </>
-        )}
+        {tab === 'home' && <HomeDiscovery
+          products={items}
+          coupons={state.coupons}
+          busy={!!detail||!!sheet||filters}
+          choose={choose}
+          openPlan={()=>go('plan')}
+          openWork={()=>setSheet('work')}
+          openProduct={p=>{pick([]);setDetail(p);}}
+          renderCard={p=><Card key={p.id} p={p}/>}
+        />}
         {tab === 'menu' && (
           <>
             <div className="fe-chips">
@@ -631,6 +548,7 @@ export default function FoodExperience() {
                 </button>
               ))}
             </div>
+            <button className="fe-primary" onClick={()=>void signOut()}>Switch account / Sign out</button>
             <label className="fe-consent">
               <input
                 type="checkbox"
@@ -640,7 +558,7 @@ export default function FoodExperience() {
                     ...s,
                     profile: { ...s.profile, updatesConsent: e.target.checked },
                   }));
-                  toast('Communication preference saved on this browser.');
+                  toast('Communication preference saved.');
                 }}
               />
               <span>
@@ -661,6 +579,8 @@ export default function FoodExperience() {
         ].map(({ id, icon: Icon, label }) => (
           <button
             key={id}
+            aria-label={id==='cart'?'Bag, '+count+' items, '+money(subtotal):label}
+            aria-current={tab===id?'page':undefined}
             className={id === 'cart' && count ? 'fe-full-bag' : tab === id ? 'active' : ''}
             onClick={() => go(id as Tab)}
           >
@@ -671,6 +591,7 @@ export default function FoodExperience() {
       </nav>
       {detail && (
         <Modal title={detail.name} onClose={() => setDetail(null)} wide>
+          <p style={{padding:'0 16px'}}>{detail.description}{!!detail.discountPercent&&' · '+detail.discountPercent+'% OFF'}</p>
           <div className="fe-detail">
             <img className="fe-detail-photo" src={detail.image} alt={detail.name} />
             <div className="fe-detail-body">
@@ -811,10 +732,10 @@ export default function FoodExperience() {
         <Modal title="Your details" onClose={() => setSheet('')}>
           <form
             className="fe-form"
-            onSubmit={(e) => {
+            onSubmit={async(e) => {
               e.preventDefault();
               const f = new FormData(e.currentTarget);
-              setState((s) => ({
+              const result=await save((s) => ({
                 ...s,
                 profile: {
                   ...s.profile,
@@ -824,8 +745,7 @@ export default function FoodExperience() {
                   preferences: String(f.get('diet')),
                 },
               }));
-              setSheet('');
-              toast('Profile updated.');
+              if(result){setSheet('');toast('Profile updated.');}
             }}
           >
             <label>
@@ -834,7 +754,7 @@ export default function FoodExperience() {
             </label>
             <label>
               Email
-              <input name="email" type="email" required defaultValue={state.profile.email} />
+              <input name="email" type="email" readOnly defaultValue={state.profile.email} />
             </label>
             <label>
               Phone
@@ -866,10 +786,10 @@ export default function FoodExperience() {
           </p>
           <form
             className="fe-form"
-            onSubmit={(e) => {
+            onSubmit={async(e) => {
               e.preventDefault();
               const f = new FormData(e.currentTarget);
-              setState((s) => ({
+              const result=await save((s) => ({
                 ...s,
                 activity: [
                   {
@@ -881,8 +801,7 @@ export default function FoodExperience() {
                   ...s.activity,
                 ],
               }));
-              toast('Support request saved.');
-              setSheet('');
+              if(result){toast('Support request saved.');setSheet('');}
             }}
           >
             <label>
@@ -901,8 +820,9 @@ export default function FoodExperience() {
   );
 }
 function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Order) => void }) {
-  const { state, setState, addToCart, toast } = useStore();
-  const [address, setAddress] = useState(state.profile.addresses[0]?.id ?? '');
+  const { state, save, addToCart, toast } = useStore();
+  const [address,setAddress]=useState(state.profile.addresses[0]?.id??'');
+  useEffect(()=>{if(!state.profile.addresses.some(a=>a.id===address))setAddress(state.profile.addresses[0]?.id??'');},[state.profile.addresses,address]);
   const days = scheduledDays();
   const [scheduled, setScheduled] = useState(false);
   const [day, setDay] = useState(days[0]);
@@ -912,6 +832,8 @@ function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Orde
   const [reward, setReward] = useState(false);
   const [notes, setNotes] = useState('');
   const [busy, setBusy] = useState(false);
+  const placing=useRef(false);
+  useEffect(()=>{if(applied&&!state.coupons.some(c=>c.code===applied&&c.active)){setApplied('');toast('This offer is no longer available.');}},[applied,state.coupons,toast]);
   const [addAddress, setAddAddress] = useState(false);
   const rows = state.cart
     .map((r) => ({ ...r, p: state.products.find((p) => p.id === r.productId) }))
@@ -929,8 +851,8 @@ function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Orde
   const rd = reward && points.available > 0 ? rewardDiscount(state.products, state.cart) : 0;
   const total = t.total - rd;
   const { goal, best, savedFee, sides } = bagOptions(state, t.subtotal, t.discount + rd, reward);
-  function place() {
-    if (busy) return;
+  async function place() {
+    if (placing.current) return;
     const delivery = deliveryLabel(scheduled, day, slot);
     if (!delivery) {
       toast('Choose an available time or deliver now.');
@@ -954,11 +876,11 @@ function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Orde
       toast('The kitchen is not accepting orders right now.');
       return;
     }
-    if (rows.some((r) => !r.p!.available || r.p!.archived || r.p!.stock < r.quantity)) {
+    if (!rows.length||rows.length!==state.cart.length||rows.some((r) => !r.p!.available || r.p!.archived || r.p!.stock < r.quantity)) {
       toast('A dish is no longer available in that quantity. Please update your bag.');
       return;
     }
-    setBusy(true);
+    placing.current=true;setBusy(true);
     const o: Order = {
       id: uid('FE').toUpperCase(),
       customerId: state.profile.id,
@@ -979,13 +901,16 @@ function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Orde
       date: new Date().toISOString(),
       slot: delivery,
       address: a.label + ', ' + a.line + ', ' + a.sector,
+      addressId:a.id,
+      scheduledDate:scheduled?day:undefined,
+      couponCode:reward||!t.discount?undefined:applied||undefined,
       payment: 'Pay on delivery',
       notes,
       pointsAwarded: false,
       loyaltyReward: rd > 0,
       rewardQualifying: !rd && !t.discount && rows.some((r) => STANDARD_MEALS.includes(r.productId)),
     };
-    setState((s) => ({
+    const result=await save((s) => ({
       ...s,
       cart: [],
       orders: [o, ...s.orders],
@@ -1003,7 +928,9 @@ function Checkout({ onMenu, onPlaced }: { onMenu: () => void; onPlaced: (o: Orde
         ...s.activity,
       ],
     }));
-    onPlaced(o);
+    placing.current=false;setBusy(false);
+    const placedOrder=result?.orders.find(order=>order.id===o.id);
+    if(placedOrder)onPlaced(placedOrder);
   }
   if (!rows.length)
     return (

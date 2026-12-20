@@ -1,18 +1,22 @@
 # Food Expresso — Customer website
 
-Food Expresso brings everyday Indian meals to homes and workplaces. The design pairs familiar thalis and tiffins with warm reds, clear typography and quick ordering.
+Customer login, catalogue, addresses, orders, meal plans, offers and enquiries use the shared Supabase database. The profile tab includes account switching.
 
-Use Node 24 and npm 11. Run these commands from the repository root.
+## Run locally
 
-~~~sh
+Use the Node/npm versions supported by the repository.
+
+```sh
 npm ci
+# Copy .env.example to .env.local if it doesn't exist
 npm run typecheck
+npm run dev   # port 3000
 npm test
-npm run dev
-~~~
+npm run build
+```
 
-Open http://localhost:3000/. Run npm run build to generate the static site in out/.
+The shared project URL and browser-safe publishable key are listed in .env.example. Set the relevant FOOD_TEST_ACCOUNTS flag to true in your local environment to show customer and rider test-account shortcuts. Test credentials are provided separately in the parent workspace and should be kept private. The service-role key and management access token are server-only.
 
-This standalone prototype uses local state. Orders, accounts and payments are simulated. There is no shared backend or production authentication. 
+Orders use pay on delivery. Live GPS requires foreground location permission and an actual delivery position. Admin can configure the kitchen pickup address and rider delivery earnings in Settings.
 
-Set NEXT_PUBLIC_ADMIN_URL before building to point dashboard links to your admin site.
+The database schema and server functions are maintained in the foodexpressoadmin repository under supabase/.

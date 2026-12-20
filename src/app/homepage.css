@@ -1,0 +1,114 @@
+/* Homepage-only layout. Food prices, availability and discounts continue to come from the live catalogue. */
+.fe-app.fe-home-page .fe-main { max-width: 1280px; padding-top: 24px; }
+.fe-home-page .fe-search { margin-bottom: 20px; }
+.fe-promo-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 16px; min-height: 390px; }
+.fe-promo, .fe-team-promo { position: relative; overflow: hidden; border: none; text-align: left; border-radius: 24px; isolation: isolate; }
+.fe-promo { display: flex; align-items: center; padding: 26px; min-width: 0; }
+.fe-promo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .45s ease; }
+.fe-promo:hover img { transform: scale(1.035); }
+.fe-promo-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,rgba(59,6,12,.85) 0%,rgba(88,9,16,.60) 36%,transparent 72%); }
+.fe-promo-content { display: flex; align-items: flex-start; flex-direction: column; position: relative; gap: 11px; max-width: 59%; }
+.fe-promo-main { padding: clamp(30px,3.5vw,52px); background: #70121b; color: #fff9ef; min-height: 100%; }
+.fe-promo-main img { object-position: right center; }
+.fe-promo-title { display: block; font-size: clamp(27px,2.5vw,38px); font-weight: 800; letter-spacing: -.055em; line-height: 1.02; }
+.fe-promo-main .fe-promo-title { font-family: Jakarta,system-ui,sans-serif; font-size: clamp(38px,4.2vw,66px); letter-spacing: -.07em; }
+.fe-promo-main .fe-promo-content { max-width: 64%; gap: 13px; }
+.fe-promo-description { font-size: 14px; line-height: 1.45; font-weight: 500; max-width: 250px; }
+.fe-promo-main .fe-promo-description { font-size: clamp(14px,1.3vw,18px); color: #fff1d9; }
+.fe-promo-price { font-size: 13px; font-weight: 700; color: #ffe6bc; }
+.fe-promo-cta { display: inline-flex; align-items: center; gap: 9px; padding: 10px 15px; border-radius: 40px; font-size: 13px; font-weight: 800; line-height: 1.25; background: #fff5df; color: #8f202b; white-space: nowrap; }
+.fe-promo-main .fe-promo-cta { font-size: 14px; padding: 13px 20px; margin-top: 3px; }
+.fe-promo-side { display: grid; grid-template-rows: repeat(2,minmax(0,1fr)); gap: 16px; min-width: 0; }
+.fe-promo-side .fe-promo { min-height: 184px; border-radius: 22px; }
+.fe-promo-club { color: #1c4533; background: #f1e8ce; }
+.fe-promo-tandoor { color: #542510; background: #e6a344; }
+.fe-promo-club:before,.fe-promo-tandoor:before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.fe-promo-club:before { background: linear-gradient(90deg,#f6eedc 0%,rgba(246,238,220,.95) 25%,rgba(246,238,220,.66) 49%,transparent 80%); }
+.fe-promo-tandoor:before { background: linear-gradient(90deg,#f7b653 0%,rgba(243,168,68,.94) 28%,rgba(243,168,68,.60) 50%,transparent 82%); }
+.fe-promo-side .fe-promo-description { font-size: 12px; }
+.fe-promo-side .fe-promo-cta { background: #1d4c3a; color: #fff7df; padding: 9px 12px; font-size: 11px; }
+.fe-promo-tandoor .fe-promo-cta { background: #712a19; }
+.fe-home-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 15px; margin: 0 0 18px; }
+.fe-home-heading h2 { margin: 0; font-size: clamp(23px,2.3vw,33px); line-height: 1.15; letter-spacing: -.045em; }
+.fe-home-heading button { display: flex; align-items: center; gap: 6px; color: #bd263a; font-weight: 750; font-size: 13px; white-space: nowrap; border: 0; background: none; padding: 5px 0; }
+.fe-home-categories, .fe-home-offers, .fe-home-collection, .fe-home-spotlight { margin-top: 42px; }
+.fe-category-tiles { display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: 14px; }
+.fe-category-tiles button { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 10px 5px; background: #fffdfb; color: var(--ink); border: 1px solid #eee6de; border-radius: 21px; min-width: 0; font-size: 14px; font-weight: 750; }
+.fe-category-picture { display: block; width: min(100%,106px); aspect-ratio: 1; border-radius: 18px; overflow: hidden; background: #f0e6d9; }
+.fe-category-picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fe-category-tiles button:hover { background: #fdf0e3; border-color: #e9c9b8; }
+.fe-offer-tiles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.fe-offer-tile { display: flex; gap: 17px; align-items: center; text-align: left; border-radius: 20px; padding: 21px; background: #fceade; border: 1px solid #ecd0bd; color: #8f272f; }
+.fe-offer-forest { background: #e7eee6; color: #28533a; border-color: #d4e1d0; }
+.fe-offer-icon { flex-shrink: 0; width: 48px; aspect-ratio: 1; display: grid; place-items: center; background: #fff8ed; border-radius: 50%; }
+.fe-offer-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.fe-offer-copy strong { font-size: 27px; letter-spacing: -.04em; }
+.fe-offer-copy small { font-size: 13px; }
+.fe-offer-code { align-self: flex-start; margin-top: 5px; font-size: 12px; font-weight: 800; border: 1px dashed currentColor; padding: 4px 9px; border-radius: 5px; }
+.fe-home-dishes { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.fe-home-dishes .fe-dish { min-width: 0; overflow: hidden; }
+.fe-home-dishes .fe-dish .fe-photo { height: auto; aspect-ratio: 4/3; }
+.fe-home-dishes .fe-dish-info > p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 35px; margin-bottom: 10px; }
+.fe-home-dishes .fe-dish-name { overflow-wrap: anywhere; }
+.fe-home-spotlight { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 20px; align-items: stretch; }
+.fe-home-spotlight-single { grid-template-columns: minmax(0,1fr); }
+.fe-home-spotlight-single .fe-team-promo { margin-top: 0; }
+.fe-home-spotlight > div { min-width: 0; }
+.fe-home-spotlight .tableHero { margin: 0; }
+.fe-home-spotlight .tableStory { aspect-ratio: 16/10; }
+.fe-team-promo { color: #fff6e4; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(22px,4vw,45px); gap: 18px; background: #194b3b; margin-top: 56px; }
+.fe-team-icon { width: 54px; height: 54px; display: grid; place-items: center; background: rgba(255,255,255,.12); border-radius: 16px; color: #ffdba8; }
+.fe-team-promo strong { font-size: clamp(25px,3vw,40px); line-height: 1.12; letter-spacing: -.05em; max-width: 320px; }
+.fe-team-promo > span:not(.fe-team-icon,.fe-team-link) { font-size: 14px; line-height: 1.5; max-width: 310px; }
+.fe-team-link { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 800; padding: 12px 16px; color: #204b3b; background: #fff4db; border-radius: 30px; }
+.fe-home-footer { text-align: center; padding: 56px 15px 32px; }
+.fe-home-footer h2 { margin: 0 0 17px; font-size: 29px; }
+.fe-home-footer .fe-primary { display: inline-flex; align-items: center; gap: 9px; }
+@media(min-width:1000px){.fe-app.fe-home-page .fe-bottom-nav { display: none; }.fe-app.fe-home-page {padding-bottom:50px;}}
+@media(max-width:960px){
+ .fe-promo-grid { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); min-height:350px; }
+ .fe-category-tiles { grid-template-columns: repeat(4,minmax(0,1fr)); }
+ .fe-home-dishes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:700px){
+ .fe-app.fe-home-page .fe-main{padding-top:12px;}
+ .fe-promo-grid { display: flex; flex-direction:column; min-height:0; gap:12px; }
+ .fe-promo-main { min-height: 226px; padding: 21px 19px; border-radius: 20px; }
+ .fe-promo-main .fe-promo-content { max-width: 67%; gap: 9px; }
+ .fe-promo-main .fe-promo-title { font-size: clamp(31px,8.2vw,42px); }
+ .fe-promo-main .fe-promo-description { font-size: 12px; max-width:170px; }
+ .fe-promo-price {font-size:11px;}
+ .fe-promo-main .fe-promo-cta{font-size:12px;padding:10px 13px;margin-top:2px;}
+ .fe-promo-side { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; gap:10px; }
+ .fe-promo-side .fe-promo { min-height:139px; border-radius:17px; padding:13px 10px; }
+ .fe-promo-content { max-width:76%; gap:8px; }
+ .fe-promo-side .fe-promo-title {font-size:clamp(16px,4.3vw,21px);}
+ .fe-promo-side .fe-promo-description{font-size:10px;line-height:1.3;}
+ .fe-promo-side .fe-promo-cta {font-size:10px;padding:7px 8px;gap:3px;}
+ .fe-promo-side .fe-promo-cta svg {width:11px;}
+ .fe-promo-side .fe-promo img {object-position:right center;}
+ .fe-promo-club:before {background:linear-gradient(90deg,#f6eedc 10%,#f6eedce8 36%,#f6eedc75 70%,transparent 100%);}
+ .fe-promo-tandoor:before {background:linear-gradient(90deg,#f7b653 8%,#f7b653e8 34%,#f7b65368 70%,transparent 100%);}
+ .fe-home-categories,.fe-home-offers,.fe-home-collection,.fe-home-spotlight{margin-top:30px;}
+ .fe-home-heading {margin-bottom:13px;gap:8px;}
+ .fe-home-heading h2 {font-size:22px;line-height:1.18;}
+ .fe-home-heading button {font-size:12px;gap:3px;}
+ .fe-category-tiles { display:grid; grid-auto-flow:column; grid-template-columns:none; grid-auto-columns:82px; gap:9px; overflow-x:auto; padding-bottom:7px; scrollbar-width:none; }
+ .fe-category-tiles::-webkit-scrollbar,.fe-home-dishes::-webkit-scrollbar,.fe-offer-tiles::-webkit-scrollbar {display:none;}
+ .fe-category-tiles button{padding:6px 5px;gap:7px;border-radius:17px;font-size:11px;}
+ .fe-category-picture{border-radius:14px;}
+ .fe-offer-tiles {grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(235px,84%);overflow-x:auto;gap:10px;padding-bottom:5px;scrollbar-width:none;}
+ .fe-offer-tile{padding:14px;gap:10px;border-radius:17px;}
+ .fe-offer-icon{width:38px;}
+ .fe-offer-copy strong{font-size:23px;}
+ .fe-offer-copy small{font-size:11px;}
+ .fe-home-dishes { grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(157px,45%);overflow-x:auto;gap:10px;padding-bottom:8px;scroll-snap-type:x proximity;scrollbar-width:none; }
+ .fe-home-dishes .fe-dish{scroll-snap-align:start;border-radius:15px;}
+ .fe-home-dishes .fe-dish-info > p{font-size:12px;}
+ .fe-home-dishes .fe-dish .fe-photo-label{font-size:10px!important;}
+ .fe-home-spotlight {grid-template-columns:minmax(0,1fr);gap:14px;}
+ .fe-team-promo {margin-top:0;padding:20px;border-radius:19px;gap:10px;}
+ .fe-team-promo strong{font-size:26px;}
+ .fe-home-footer {padding-top:35px;}
+}
+@media(prefers-reduced-motion:reduce){.fe-promo img{transition:none}.fe-promo:hover img{transform:none}}

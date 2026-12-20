@@ -18,8 +18,9 @@ import {
 } from '@/lib/planner';
 import type { ScheduledMeal, Subscription } from '@/lib/model';
 export default function MonthlyPlanner() {
-  const { state, setState, toast, queueSubscriptionMeal } = useStore();
+  const { state, setState, save:saveState, toast, queueSubscriptionMeal } = useStore();
   const [step, setStep] = useState(0);
+  const [saving,setSaving]=useState(false);
   const [count, setCount] = useState(20);
   const [nickname, rename] = useState('');
   const [start, setStart] = useState(defaultStart());
@@ -61,7 +62,8 @@ export default function MonthlyPlanner() {
   const days = [...new Set(planned.map((e) => e.date))];
   const edit = (id: string, fn: (p: Subscription) => Subscription) =>
     setState((s) => ({ ...s, subscriptions: s.subscriptions.map((p) => (p.id === id ? fn(p) : p)) }));
-  function save() {
+  async function save() {
+    if(saving)return;
     const a = state.profile.addresses.find((a) => a.id === address);
     if (!a || !validSchedule(schedule, start, plan.validity, plan.meals))
       return toast('Choose a delivery address and valid future meals.');
@@ -78,6 +80,7 @@ export default function MonthlyPlanner() {
       expires: expiry,
       slot: '12:30–1:00 PM',
       address: a.label + ', ' + a.line + ', ' + a.sector,
+      addressId:a.id,
       diet,
       weekdays,
       sessions,
@@ -87,7 +90,10 @@ export default function MonthlyPlanner() {
       selectedMeals: Object.fromEntries(schedule.map((e) => [e.date, e.productId])),
       skipped: [],
     };
-    setState((s) => ({ ...s, subscriptions: [p, ...s.subscriptions] }));
+    setSaving(true);
+    const result=await saveState((s) => ({ ...s, subscriptions: [p, ...s.subscriptions] }));
+    setSaving(false);
+    if(!result?.subscriptions.some(a=>a.id===p.id))return;
     setStep(0);
     rename('');
     setCount(20);
@@ -474,7 +480,7 @@ export default function MonthlyPlanner() {
                     !weekdays.length ||
                     !sessions.length)) ||
                 (step === 2 && !meals.length) ||
-                (step === 3 && (!planned.length || !address))
+                (step === 3 && (!planned.length || !address || saving))
               }
               onClick={() => (step === 3 ? save() : setStep(step + 1))}
             >
